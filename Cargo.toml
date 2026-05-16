@@ -1,0 +1,15 @@
+[package]
+name = "prompt-inj-rs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Prompt-injection risk scanner. Rust port of @mukundakatta/prompt-injection-shield. Returns a 0-1 score plus per-rule findings. Zero deps."
+authors = ["Mukunda Rao Katta <mukunda.vjcs6@gmail.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/MukundaKatta/prompt-inj-rs"
+homepage = "https://github.com/MukundaKatta/prompt-inj-rs"
+documentation = "https://docs.rs/prompt-inj-rs"
+readme = "README.md"
+keywords = ["prompt-injection", "security", "ai", "llm", "guardrails"]
+categories = ["text-processing"]
+exclude = [".github/*", "target/*"]
